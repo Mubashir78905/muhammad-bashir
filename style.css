@@ -106,7 +106,7 @@ h1 span { color: var(--gold); }
   transition: background .2s ease, border-color .2s ease, transform .2s ease;
 }
 .primary-button svg, .contact-button svg, .work-arrow, .social-link svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.primary-button.whatsapp { background: var(--gold); color: #171712; border: 1px solid var(--gold); }
+.primary-button.whatsapp { background: var(--gold); color: #181813; border: 1px solid var(--gold); }
 .primary-button.website { border: 1px solid #706751; background: rgba(255,255,255,.015); color: var(--text); }
 .primary-button:hover { transform: translateY(-2px); }
 .primary-button.whatsapp:hover { background: #efcf9a; }
