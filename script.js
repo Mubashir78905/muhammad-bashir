@@ -4,7 +4,7 @@
  */
 const PROFILE = {
   name: 'Muhammad Bashir',
-  title: 'Co-Founder',
+  title: 'Managing Partner',
   company: 'Royal Flower Decor',
   phone: '+923002076022',                 // e.g. +923001234567
   whatsapp: '+923002076022',              // e.g. 923001234567 (no +)
