@@ -3,12 +3,12 @@
  * Update the fields below for each founder. Leave contact fields blank until confirmed.
  */
 const PROFILE = {
-  name: 'Mubashir Bashir',
+  name: 'Muhammad Bashir',
   title: 'Co-Founder',
   company: 'Royal Flower Decor',
-  phone: '',                 // e.g. +923001234567
-  whatsapp: '',              // e.g. 923001234567 (no +)
-  email: '',                 // e.g. hello@example.com
+  phone: '+923002076022',                 // e.g. +923001234567
+  whatsapp: '+923002076022',              // e.g. 923001234567 (no +)
+  email: 'fpbashir@gmail.com',                 // e.g. hello@example.com
   website: 'https://royalflowerdecor.pk/',
   profileUrl: 'https://mubashir.royalflowerdecor.pk/',
   instagram: '',             // optional official company Instagram URL
@@ -52,7 +52,14 @@ function setupLink(id, url, missingMessage) {
 
 const whatsappNumber = PROFILE.whatsapp.replace(/\D/g, '');
 const phoneNumber = PROFILE.phone.replace(/[^+\d]/g, '');
-setupLink('whatsapp-link', whatsappNumber ? `https://wa.me/${whatsappNumber}` : '', 'WhatsApp number has not been added yet');
+// setupLink('whatsapp-link', whatsappNumber ? `https://wa.me/${whatsappNumber}` : '', 'WhatsApp number has not been added yet');
+const whatsappMessage = `Hello ${PROFILE.name}, I would like to know more about your decoration services.`;
+
+setupLink(
+  'whatsapp-link',
+  whatsappNumber ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}` : '',
+  'WhatsApp number has not been added yet'
+);
 setupLink('call-link', phoneNumber ? `tel:${phoneNumber}` : '', 'Phone number has not been added yet');
 setupLink('email-link', PROFILE.email ? `mailto:${PROFILE.email}` : '', 'Email address has not been added yet');
 const inquiryMessage = `Hello ${PROFILE.name}, I'm planning an event and would like to discuss décor with Royal Flower Decor.\nEvent type: \nEvent date: \nVenue: `;
