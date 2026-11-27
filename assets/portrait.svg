@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="48%" cy="25%" r="80%"><stop stop-color="#3b392d"/><stop offset="1" stop-color="#181a17"/></radialGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9bd8b"/><stop offset="1" stop-color="#907b55"/></linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="200" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="176" fill="none" stroke="url(#stroke)" stroke-opacity=".3" stroke-width="1.5"/>
+  <text x="200" y="237" text-anchor="middle" font-family="Georgia, serif" font-size="119" letter-spacing="-10" fill="#d9bd8b">MB</text>
+  <path d="M143 266h114" stroke="#a58e65" stroke-width="2" opacity=".55"/>
+</svg>
