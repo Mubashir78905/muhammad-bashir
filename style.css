@@ -220,9 +220,9 @@ h1 span { color: var(--gold); }
   h1 { font-size: clamp(41px, 10vw, 52px); }
   .intro { max-width: 360px; font-size: 14px; margin-top: 12px; }
   .role { font-size: 13px; }
-  .primary-actions { margin-top: 23px; gap: 10px; }
+  .primary-actions { margin-top: 23px; gap: 10px; margin-inline: 0; }
   .primary-button { min-height: 51px; font-size: 14px; border-radius: 11px; }
-  .contact-section { margin-top: 24px; padding-top: 20px; }
+  .contact-section { margin-top: 24px; padding-top: 20px;  margin-inline: 0; }
   .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .contact-button { min-height: 56px; flex-direction: row; gap: 8px; font-size: 13px; }
   .contact-button svg { width: 18px; height: 18px; }
